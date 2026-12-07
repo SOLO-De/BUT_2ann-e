@@ -27,7 +27,7 @@ public class Inventory {
     }
 
     public List<Instrument> search(InstrumentSpec searchinstrument) {
-        List<Instrument> matchingInst= new LinkedList<Instrument>();
+        List<Instrument>  matchingInst= new LinkedList<Instrument>();
         for (Iterator<Instrument> i = Instruments.iterator(); i.hasNext();){
             Instrument instrument =(Instrument)i.next();
             if (searchinstrument.matches(instrument.getSpec())){
