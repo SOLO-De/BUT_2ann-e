@@ -17,7 +17,7 @@ public class Inventory {
     }
 
     public Instrument getInstrument(String serialNumber) {
-        for (Iterator i = Instruments.iterator();i.hasNext();){
+        for (Iterator<Instrument> i = Instruments.iterator(); i.hasNext();){
             Instrument instrument= (Instrument) i.next();
             if(instrument.getSerialNumber().equals(serialNumber)){
                 return instrument;
@@ -26,9 +26,9 @@ public class Inventory {
         return null;
     }
 
-    public List search(InstrumentSpec searchinstrument) {
-        List matchingInst= new LinkedList();
-        for (Iterator i = Instruments.iterator(); i.hasNext();){
+    public List<Instrument> search(InstrumentSpec searchinstrument) {
+        List<Instrument> matchingInst= new LinkedList<Instrument>();
+        for (Iterator<Instrument> i = Instruments.iterator(); i.hasNext();){
             Instrument instrument =(Instrument)i.next();
             if (searchinstrument.matches(instrument.getSpec())){
                 matchingInst.add(instrument);
