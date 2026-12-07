@@ -18,6 +18,7 @@ public class GuitarSpec extends InstrumentSpec {
 
     @Override
     public boolean matches(InstrumentSpec otherspec){
+        System.out.println("matches de guitarspec");
         if (otherspec instanceof GuitarSpec){
             return this.numberStrings== ((GuitarSpec) otherspec).getNumberStrings() && super.matches(otherspec) ;
         }

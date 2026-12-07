@@ -16,10 +16,10 @@ public class FindInstrumentTester {
     InstrumentSpec whatErinLikes= new GuitarSpec(Builder.FENDER,"Stratocastor", Type.ELECTRIC, Wood.ALDER,Wood.ALDER,6);
 	InstrumentSpec whatErinLikes2 = new MandolinSpec(Builder.PRS,"F-5G", Type.ACOUSTIC, Wood.MAPLE,Wood.MAPLE,Style.F);
 
-    List matchingInstruments = inventory.search(whatErinLikes);  // tester plusieurs recherches
+    List matchingInstruments = inventory.search(whatErinLikes2);  // tester plusieurs recherches
   
     if (!matchingInstruments.isEmpty())
-      System.out.println( "Here's what we have for you:\n" +matchingInstruments);
+      System.out.println( "Here's what we have for you:\n" +matchingInstruments.toString());
     else
       System.out.println("Sorry, Erin, we have nothing for you.");
 

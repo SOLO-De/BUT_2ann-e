@@ -16,7 +16,7 @@ public class Guitar extends Instrument {
     }
 
 
-    public double getPrice() {
+   public double getPrice() {
         return price;
     }
 
@@ -24,8 +24,8 @@ public class Guitar extends Instrument {
         this.price=parprice;
     }
 
-    public GuitarSpec getGuitarSpec() {
+    /*public GuitarSpec getGuitarSpec() {
         return GuitarSpec;
-    }
+    }*/
 
 }

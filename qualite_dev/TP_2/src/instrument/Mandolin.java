@@ -3,7 +3,7 @@ package instrument;
 public class Mandolin extends Instrument {
     private String serialNumber;
     private double price;
-    private MandolinSpec Mandolinspec;
+    private MandolinSpec mandolinspec;
     public Mandolin(String parNumber, double parprice,  MandolinSpec parMandolinSpec) {
         super(parNumber,parprice,parMandolinSpec);
 
@@ -24,6 +24,6 @@ public class Mandolin extends Instrument {
     }
 
     public MandolinSpec getMandolinspec() {
-        return Mandolinspec;
+        return mandolinspec;
     }
 }

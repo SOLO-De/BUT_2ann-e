@@ -32,7 +32,18 @@ public abstract class InstrumentSpec {
     public String getModel(){
         return model;
     }
+
     public boolean matches(InstrumentSpec otherSpec){
-        return this.builder==otherSpec.getBuilder() && this.model == otherSpec.getModel() && this.type==otherSpec.getType() && this.Backwood==otherSpec.getBackwood() && this.Topwood==otherSpec.getTopwood();
+
+        System.out.println("matches de instrrspec");
+        return this.builder==otherSpec.getBuilder() &&
+                this.model == otherSpec.getModel() &&
+                this.type==otherSpec.getType() &&
+                this.Backwood==otherSpec.getBackwood() &&
+                this.Topwood==otherSpec.getTopwood();
+    }
+
+    public String toStrings(){
+        return builder+"/n"++""
     }
 }
