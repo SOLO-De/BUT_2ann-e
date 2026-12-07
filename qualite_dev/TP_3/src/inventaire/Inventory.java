@@ -8,9 +8,9 @@ import java.util.LinkedList;
 import java.util.List;
 
 public class Inventory {
-    private List Instruments;
+    private List<Instrument> Instruments;
     public Inventory(){
-        Instruments = new LinkedList();
+        Instruments = new LinkedList<Instrument>();
     }
     public void addInstrument(String Number, double price, InstrumentSpec InstSpec){
         Instruments.add(new Instrument(Number,price, InstSpec) );
